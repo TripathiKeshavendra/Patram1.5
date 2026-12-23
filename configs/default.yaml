@@ -1,0 +1,34 @@
+# PatramGuard Default Configuration
+# BharatGen Patram Innovision Track 3 (Zero Silent Errors)
+
+mode: cached  # cached | live | mock
+
+paths:
+  raw_data: data/raw
+  synthetic_data: synthetic
+  cache_dir: results/cache
+  plots_dir: results/plots
+  audit_log: results/audit_log.jsonl
+
+seeds:
+  split_seed: 42
+  synthetic_seed: 1337
+
+preprocessing:
+  image_dpi: 300
+  max_pages: 10
+
+security:
+  min_contrast_ratio: 1.5
+  micro_text_pt_threshold: 4.0
+  enable_injection_scan: true
+
+recovery:
+  confidence_threshold: 0.75
+  math_tolerance: 0.01
+  max_recovery_attempts: 2
+  enable_crop_recovery: true
+
+trust:
+  auto_accept_min_score: 0.90
+  human_review_below_score: 0.75

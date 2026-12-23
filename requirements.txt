@@ -1,0 +1,14 @@
+pymupdf
+opencv-python-headless
+pydantic>=2
+rapidfuzz
+openpyxl
+numpy
+pandas
+scikit-learn
+matplotlib
+reportlab
+pillow
+pytest
+gradio
+pyyaml
